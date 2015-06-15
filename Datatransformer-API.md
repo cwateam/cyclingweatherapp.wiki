@@ -1,3 +1,4 @@
+<pre><code>
 [{"created" => 1434353634953,
 "l" => {'0' => 69.04832,
         '1' => 27.75682},
@@ -14,3 +15,4 @@
 "value" => 12.2,
 "source" => "fmi",
 "sensor_type" => "fmi universal"}]
+</code></pre>
