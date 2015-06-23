@@ -22,3 +22,7 @@ Install RVM, Ruby, and Rails in a single command: `\curl -L https://get.rvm.io |
 Will take awhile..
 
 Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/rvm`
+
+### Install Passenger and Nginx
+
+[source](https://www.linode.com/docs/websites/ror/ruby-on-rails-with-nginx-on-debian-7-wheezy)
