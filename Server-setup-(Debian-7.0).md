@@ -2,9 +2,9 @@
 
 Login as root.
 
-`adduser deployer`
+Add user deployer:`adduser deployer`
 
-`adduser deployer sudo`
+Add deployer to sudoers group:`adduser deployer sudo`
 
 ### Install RVM, Ruby and Rails (single-user install for deployer)
 
