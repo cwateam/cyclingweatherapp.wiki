@@ -4,7 +4,9 @@ Login as root.
 
 `adduser deployer`
 
-### Install RVM, Ruby and Rails (single-user install for deployer) [source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
+### Install RVM, Ruby and Rails (single-user install for deployer)
+
+[source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
 
 Login as deployer.
 
