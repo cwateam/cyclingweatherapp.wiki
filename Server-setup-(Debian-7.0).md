@@ -25,4 +25,6 @@ Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/r
 
 ### Install Passenger and Nginx
 
-Follow instructions on (do all steps as deployer)[https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
+Follow instructions on [https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
+
+Open source version is fine.
