@@ -4,7 +4,7 @@ Login as root.
 
 `adduser deployer`
 
-### Install Ruby Version Manager (single-user install for deployer)
+### Install Ruby Version Manager, Ruby and Rails (single-user install for deployer)
 
 Login as deployer.
 
