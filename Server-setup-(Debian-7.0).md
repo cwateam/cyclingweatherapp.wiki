@@ -13,6 +13,7 @@ Make sure repositories are up-to-date:
 
 RVM will be installed from the project's website.
 
+*Make sure you are doing this as deployer, not as root*
 Install RVM, Ruby, and Rails in a single command: `\curl -L https://get.rvm.io | bash -s stable --rails`
 
 [source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
