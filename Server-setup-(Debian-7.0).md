@@ -21,6 +21,8 @@ RVM will be installed from the project's website.
 
 Install RVM, Ruby, and Rails in a single command: `\curl -L https://get.rvm.io | bash -s stable --rails`
 
+One liner will not work at first. Read messages carefully and maybe run command `command here`
+
 Will take awhile..
 
 Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/rvm`
