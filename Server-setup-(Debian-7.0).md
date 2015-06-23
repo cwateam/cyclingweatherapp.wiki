@@ -19,5 +19,6 @@ Install RVM, Ruby, and Rails in a single command: `\curl -L https://get.rvm.io |
 
 Will take awhile..
 
+Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/rvm`
 
 [source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
