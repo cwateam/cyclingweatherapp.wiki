@@ -6,7 +6,7 @@ Login as root.
 
 ### Install Ruby Version Manager (single user install for deployer)
 
-**Login as deployer.**
+Login as deployer.
 
 Make sure repositories are up-to-date.
 
