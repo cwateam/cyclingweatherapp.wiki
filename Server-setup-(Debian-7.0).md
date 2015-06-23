@@ -6,4 +6,10 @@ Login as root.
 
 ### Install Ruby Version Manager (single user install for deployer)
 
+Login as deployer.
+
+Make sure repositories are up-to-date.
+
+`sudo apt-get update`
+
 [source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
