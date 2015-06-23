@@ -8,8 +8,7 @@ Login as root.
 
 Login as deployer.
 
-Make sure repositories are up-to-date.
-
+Make sure repositories are up-to-date:
 `sudo apt-get update`
 
 RVM will be installed from the project's website.
