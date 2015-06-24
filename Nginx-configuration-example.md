@@ -17,10 +17,10 @@ events {
 http {
     passenger_root /usr/local/rvm/gems/ruby-2.2.2/gems/passenger-5.0.8;
     passenger_ruby /usr/local/rvm/gems/ruby-2.2.2/wrappers/ruby;
-# Only for development purposes.                                                                                               
-# Remove this line when you upload an actual application.                                                                      
-# For * TESTING * purposes only.                                                                                               
-passenger_app_env development;
+    # Only for development purposes.                                                                                               
+    # Remove this line when you upload an actual application.                                                                      
+    # For * TESTING * purposes only.                                                                                               
+    passenger_app_env development;
 
     include       mime.types;
     default_type  application/octet-stream;
@@ -31,7 +31,7 @@ passenger_app_env development;
 
     #access_log  logs/access.log  main;
 
-sendfile        on;
+    sendfile        on;
     #tcp_nopush     on;                                                                                                        
 
     #keepalive_timeout  0;                                                                                                     
@@ -49,7 +49,7 @@ sendfile        on;
 
     }
 
-server {
+    server {
         listen       81;
 	server_name  cwa_staging;
 
@@ -69,7 +69,7 @@ server {
 
     }
 
-# another virtual host using mix of IP-, name-, and port-based configuration                                               
+    # another virtual host using mix of IP-, name-, and port-based configuration                                               
     #                                                                                                                          
     #server {                                                                                                                  
     #    listen       8000;                                                                                                    
@@ -82,7 +82,7 @@ server {
     #    }                                                                                                                     
     #} 
 
-# HTTPS server                                                                                                             
+    # HTTPS server                                                                                                             
     #                                                                                                                          
     #server {                                                                                                                  
     #    listen       443 ssl;                                                                                                 
