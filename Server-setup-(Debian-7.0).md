@@ -56,3 +56,11 @@ Login as deployer.
 `make`
 
 `make test`
+
+`sudo make install`
+
+`cd utils`
+
+`sudo ./install_server.sh`
+
+enter, enter, enter, enter...
