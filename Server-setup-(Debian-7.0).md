@@ -37,7 +37,6 @@ Follow instructions on (only part 2.3) [https://www.phusionpassenger.com/documen
 
 ### Install Redis
 
-[source 1](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis)
-[source 2](http://redis.io/download)
+[source 1](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis) [source 2](http://redis.io/download)
 
 Login as deployer.
