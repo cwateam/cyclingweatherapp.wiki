@@ -1,3 +1,4 @@
+<pre><code>
 #user  nobody;                                                                                                                 
 worker_processes  1;
 
@@ -102,3 +103,4 @@ server {
     #    }                                                                                                                     
     #}
 }
+</code></pre>
