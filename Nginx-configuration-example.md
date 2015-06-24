@@ -53,23 +53,26 @@ http {
     # gzip_http_version 1.1;
     # gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;
 
-    passenger_root /usr/local/rvm/gems/ruby-2.2.2/gems/passenger-5.0.8;
-    passenger_ruby /usr/local/rvm/gems/ruby-2.2.2/wrappers/ruby;
+    ##
+    # Phusion Passenger config
+    ##
+    # Uncomment it if you installed passenger or passenger-enterprise
+    ##
+
+    passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
+    passenger_ruby /usr/bin/passenger_free_ruby;
+
+    ##
+    # Virtual Host Configs
+    ##
+
+    include /etc/nginx/conf.d/*.conf;
+    include /etc/nginx/sites-enabled/*;
+
     # Only for development purposes.                                                                                               
     # Remove this line when you upload an actual application.                                                                      
     # For * TESTING * purposes only.                                                                                               
     #passenger_app_env development;
-
-    #log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '                                                 
-    #                  '$status $body_bytes_sent "$http_referer" '                                                             
-    #                  '"$http_user_agent" "$http_x_forwarded_for"';                                                           
-
-    #access_log  logs/access.log  main;                                                                                                        
-
-    #keepalive_timeout  0;                                                                                                     
-    keepalive_timeout  65;
-
-    #gzip  on;                                                                                                                 
 
     server {
         listen       80;
