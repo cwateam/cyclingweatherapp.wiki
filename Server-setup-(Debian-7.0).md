@@ -18,7 +18,7 @@ RVM will be installed from the project's website.
 
 *Make sure you are doing this as deployer, not as root.*
 
-Install RVM, Ruby, and Rails in a single command: `\curl -L https://get.rvm.io | bash -s stable --rails`
+Install RVM, Ruby, and Rails in a single command `\curl -L https://get.rvm.io | bash -s stable --rails`
 
 One liner will not work at first. Read messages carefully and maybe run command *like* `gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3`
 
