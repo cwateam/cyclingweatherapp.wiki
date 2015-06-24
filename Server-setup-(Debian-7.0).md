@@ -66,3 +66,5 @@ Login as deployer.
 enter, enter, enter, enter...
 
 Now you can start and stop redis with commands: `sudo service redis_6379 start` and `sudo service redis_6379 stop`.
+
+To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 defaults`
