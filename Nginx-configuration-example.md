@@ -71,7 +71,8 @@ http {
 
     # Only for development purposes.                                                                                               
     # Remove this line when you upload an actual application.                                                                      
-    # For * TESTING * purposes only.                                                                                               
+    # For * TESTING * purposes only.
+
     #passenger_app_env development;
 
     server {
