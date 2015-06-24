@@ -65,4 +65,4 @@ Login as deployer.
 
 enter, enter, enter, enter...
 
-You can start and stop redis with commands: `sudo service redis_6379 start` and ``sudo service redis_6379 stop.
+You can start and stop redis with commands: `sudo service redis_6379 start` and `sudo service redis_6379 stop`.
