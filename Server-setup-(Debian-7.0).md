@@ -40,3 +40,19 @@ Follow instructions on (only part 2.3) [https://www.phusionpassenger.com/documen
 [source 1](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis), [source 2](http://redis.io/download)
 
 Login as deployer.
+
+`sudo apt-get update`
+
+`sudo apt-get install build-essential`
+
+`sudo apt-get install tcl8.5`
+
+`wget http://download.redis.io/releases/redis-3.0.2.tar.gz`
+
+`tar xzf redis-3.0.2.tar.gz`
+
+`cd redis-3.0.2`
+
+`make`
+
+`make test`
