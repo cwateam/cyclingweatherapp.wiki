@@ -72,4 +72,6 @@ Now you can start and stop redis with commands `sudo service redis_6379 start` a
 
 To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 defaults`
 
+### Install Gdal
+
 ### Configure Nginx for application deployment
