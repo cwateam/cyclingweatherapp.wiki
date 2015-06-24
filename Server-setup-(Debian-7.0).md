@@ -79,3 +79,5 @@ To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 de
 ### Configure Nginx for application deployment
 
 `sudo nano /etc/nginx/nginx.conf`
+
+[Example config](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)
