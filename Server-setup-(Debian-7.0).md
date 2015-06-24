@@ -74,4 +74,6 @@ To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 de
 
 ### Install Gdal
 
+`sudo apt-get install gdal-bin`
+
 ### Configure Nginx for application deployment
