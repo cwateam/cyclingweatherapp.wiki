@@ -33,4 +33,4 @@ Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/r
 
 Login as deployer.
 
-Follow instructions on [https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
+Follow instructions on (only part 2.3)[https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
