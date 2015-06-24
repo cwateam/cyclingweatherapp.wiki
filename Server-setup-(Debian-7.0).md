@@ -81,3 +81,5 @@ To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 de
 `sudo nano /etc/nginx/nginx.conf`
 
 [Example config](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)
+
+[Configuring Phusion Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_configuring_phusion_passenger)
