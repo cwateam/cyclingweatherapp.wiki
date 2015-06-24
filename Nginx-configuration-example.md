@@ -1,37 +1,70 @@
 <pre><code>
-user nobody;                                                                                                                 
+user www-data;                                                                                                                 
 worker_processes 4;
-
-#error_log logs/error.log;                                                                                                    
-#error_log logs/error.log notice;                                                                                            
-#error_log logs/error.log info;                                                                                              
-
-pid /var/run/nginx.pid;                                                                                                    
-
+pid /var/run/nginx.pid;                                                                                                  
 
 events {
     worker_connections  1024;
 }
 
 http {
+    ##
+    # Basic Settings
+    ##
+
+    sendfile on;
+    tcp_nopush on;
+    tcp_nodelay on;
+    keepalive_timeout 65;
+    types_hash_max_size 2048;
+    # server_tokens off;
+    
+    # server_names_hash_bucket_size 64;
+    # server_name_in_redirect off;
+
+    include /etc/nginx/mime.types;
+    default_type application/octet-stream;
+
+    ##
+    # SSL Settings
+    ##
+
+    ssl_protocols TLSv1 TLSv1.1 TLSv1.2; # Dropping SSLv3, ref: POODLE
+    ssl_prefer_server_ciphers on;
+
+    ##
+    # Logging Settings
+    ##
+
+    access_log /var/log/nginx/access.log;
+    error_log /var/log/nginx/error.log;
+
+    ##
+    # Gzip Settings
+    ##
+
+    gzip on;
+    gzip_disable "msie6";
+
+    # gzip_vary on;
+    # gzip_proxied any;
+    # gzip_comp_level 6;
+    # gzip_buffers 16 8k;
+    # gzip_http_version 1.1;
+    # gzip_types text/plain text/css application/json application/javascript text/xml application/xml application/xml+rss text/javascript;
+
     passenger_root /usr/local/rvm/gems/ruby-2.2.2/gems/passenger-5.0.8;
     passenger_ruby /usr/local/rvm/gems/ruby-2.2.2/wrappers/ruby;
     # Only for development purposes.                                                                                               
     # Remove this line when you upload an actual application.                                                                      
     # For * TESTING * purposes only.                                                                                               
-    passenger_app_env development;
-
-    include       mime.types;
-    default_type  application/octet-stream;
+    #passenger_app_env development;
 
     #log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '                                                 
     #                  '$status $body_bytes_sent "$http_referer" '                                                             
     #                  '"$http_user_agent" "$http_x_forwarded_for"';                                                           
 
-    #access_log  logs/access.log  main;
-
-    sendfile        on;
-    #tcp_nopush     on;                                                                                                        
+    #access_log  logs/access.log  main;                                                                                                        
 
     #keepalive_timeout  0;                                                                                                     
     keepalive_timeout  65;
@@ -67,39 +100,5 @@ http {
         passenger_enabled on;
 
     }
-
-    # another virtual host using mix of IP-, name-, and port-based configuration                                               
-    #                                                                                                                          
-    #server {                                                                                                                  
-    #    listen       8000;                                                                                                    
-    #    listen       somename:8080;                                                                                           
-    #    server_name  somename  alias  another.alias;                                                                          
-
-    #    location / {                                                                                                          
-    #        root   html;                                                                                                      
-    #        index  index.html index.htm;                                                                                      
-    #    }                                                                                                                     
-    #} 
-
-    # HTTPS server                                                                                                             
-    #                                                                                                                          
-    #server {                                                                                                                  
-    #    listen       443 ssl;                                                                                                 
-    #    server_name  localhost;                                                                                               
-
-    #    ssl_certificate      cert.pem;                                                                                        
-    #    ssl_certificate_key  cert.key;                                                                                        
-
-    #    ssl_session_cache    shared:SSL:1m;                                                                                   
-    #    ssl_session_timeout  5m;                                                                                              
-
-    #    ssl_ciphers  HIGH:!aNULL:!MD5;                                                                                        
-    #    ssl_prefer_server_ciphers  on;                                                                                        
-
-    #    location / {                                                                                                          
-    #        root   html;                                                                                                      
-    #        index  index.html index.htm;                                                                                      
-    #    }                                                                                                                     
-    #}
 }
 </code></pre>
