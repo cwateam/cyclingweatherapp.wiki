@@ -1,18 +1,17 @@
 <pre><code>
-#user  nobody;                                                                                                                 
-worker_processes  1;
+user nobody;                                                                                                                 
+worker_processes 4;
 
-#error_log  logs/error.log;                                                                                                    
-#error_log  logs/error.log  notice;                                                                                            
-#error_log  logs/error.log  info;                                                                                              
+#error_log logs/error.log;                                                                                                    
+#error_log logs/error.log notice;                                                                                            
+#error_log logs/error.log info;                                                                                              
 
-#pid        logs/nginx.pid;                                                                                                    
+pid /var/run/nginx.pid;                                                                                                    
 
 
 events {
     worker_connections  1024;
 }
-
 
 http {
     passenger_root /usr/local/rvm/gems/ruby-2.2.2/gems/passenger-5.0.8;
