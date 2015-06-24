@@ -34,6 +34,8 @@ Login as deployer.
 
 Follow instructions on (only part 2.3) [https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)
 
+Open source version is fine.
+
 To set Nginx (with Passenger) to automatically start at boot, run `sudo update-rc.d nginx defaults`
 
 ### Install Redis
