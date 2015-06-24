@@ -2,9 +2,9 @@
 
 Login as root.
 
-Add user deployer:`adduser deployer`
+Add user deployer `adduser deployer`
 
-Add deployer to sudoers group:`adduser deployer sudo`
+Add deployer to sudoers group `adduser deployer sudo`
 
 ### Install RVM, Ruby and Rails (single-user install for deployer)
 
@@ -12,8 +12,7 @@ Add deployer to sudoers group:`adduser deployer sudo`
 
 Login as deployer.
 
-Make sure repositories are up-to-date:
-`sudo apt-get update`
+Make sure repositories are up-to-date `sudo apt-get update`
 
 RVM will be installed from the project's website.
 
@@ -27,7 +26,7 @@ Then run `\curl -L https://get.rvm.io | bash -s stable --rails` again.
 
 Will take awhile..
 
-Make our environment aware of the new RVM installation: `source ~/.rvm/scripts/rvm`
+Make our environment aware of the new RVM installation `source ~/.rvm/scripts/rvm`
 
 ### Install Passenger and Nginx
 
@@ -67,6 +66,6 @@ Login as deployer.
 
 enter, enter, enter, enter...
 
-Now you can start and stop redis with commands: `sudo service redis_6379 start` and `sudo service redis_6379 stop`.
+Now you can start and stop redis with commands `sudo service redis_6379 start` and `sudo service redis_6379 stop`.
 
 To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 defaults`
