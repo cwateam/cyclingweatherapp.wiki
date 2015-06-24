@@ -40,7 +40,7 @@ http {
     #gzip  on;                                                                                                                 
 
     server {
-	listen       80;
+        listen       80;
         server_name  cwa_production;
 
         root /home/deployer/apps/cwa/current/public;
@@ -51,7 +51,7 @@ http {
 
     server {
         listen       81;
-	server_name  cwa_staging;
+        server_name  cwa_staging;
 
         root /home/deployer/apps/cwa_sta/current/public;
 
@@ -60,7 +60,7 @@ http {
     }
 
     server {
-	listen       82;
+        listen       82;
         server_name  cwa_development;
 
         root /home/deployer/apps/cwa_dev/current/public;
