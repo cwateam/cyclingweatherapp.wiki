@@ -60,7 +60,7 @@ http {
     ##
 
     passenger_root /usr/lib/ruby/vendor_ruby/phusion_passenger/locations.ini;
-    passenger_ruby /home/deployer/.rvm/gems/**ruby-2.2.1**/wrappers/ruby;
+    passenger_ruby /home/deployer/.rvm/gems/ruby-2.2.1/wrappers/ruby;
 
     ##
     # Virtual Host Configs
