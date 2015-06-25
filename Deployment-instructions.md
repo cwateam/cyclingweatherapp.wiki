@@ -33,3 +33,5 @@ Copy private key to your private repos directory /cwa.
 For next step you have to be in your local repos directory /cwa.
 
 Encrypt private_key private RSA key file, that will be used for deploy `openssl aes-256-cbc -k "encryption-password" -in private_key -out config/deploy_id_rsa_enc_travis -a`
+
+Add public key to users deployer accepted keys in deployment server.
