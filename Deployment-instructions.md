@@ -4,4 +4,28 @@ When someone pushes a new commit to branch master, staging or development [travi
 
 Capistrano deploys master branch to production, staging to staging and development to development. You can find server configs for these stages from ending of [nginx config](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example).
 
-There are two places where to configure deployments: [/cwa/config/deploy.rb](https://github.com/cwateam/cyclingweatherapp/blob/master/cwa/config/deploy.rb) and [/cwa/config/deploy/](https://github.com/cwateam/cyclingweatherapp/tree/master/cwa/config/deploy).
+There are two places where to configure deployments: [/cwa/config/deploy.rb](https://github.com/cwateam/cyclingweatherapp/blob/master/cwa/config/deploy.rb) and [/cwa/config/deploy/](https://github.com/cwateam/cyclingweatherapp/tree/master/cwa/config/deploy). These four .rb files are commented so that configuring should be possible.
+
+Because we use Capistrano with Travis builds, we need to give Travis some private ssh key so that Capistrano is able to run commands in deployment server via ssh. That private encoded (aes 256 cbc) ssh key should be in file [/cwa/config/deploy_id_rsa_enc_travis](https://github.com/cwateam/cyclingweatherapp/blob/master/cwa/config/deploy_id_rsa_enc_travis)
+
+### Adding new private ssh key for auto deploys
+
+If you need to change deployment server you need to do this.
+
+Go to your local repo root.
+
+`cd cwa`
+
+Install Travis CLI tool `gem install travis`
+
+Authenticate to your account `travis login`
+
+Encrypt password and add it to .travis.yml file `travis encrypt DEPLOY_KEY="encryption-password" --add`
+
+Now, if you don't have any, generate new ssh key pair **without passphrase** to be used in deployment.
+
+Copy private key to your private repos directory /cwa.
+
+For next step you have to be in your local repos directory /cwa.
+
+Encrypt private_key private RSA key file, that will be used for deploy `openssl aes-256-cbc -k "encryption-password" -in private_key -out config/deploy_id_rsa_enc_travis -a`
