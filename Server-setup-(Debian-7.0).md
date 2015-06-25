@@ -80,7 +80,9 @@ To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 de
 
 `sudo nano /etc/nginx/nginx.conf`
 
-[Example config](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)
+Replace all with [this](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example). It's a good starting point. Please notice that ruby version in line `passenger_ruby /home/deployer/.rvm/gems/ruby-2.2.1/wrappers/ruby;` could be wrong. Easy way to check this out is to give commands `cd /home/deployer/.rvm/gems/` and `ls -a`.
+
+**Remember to** `sudo service nginx restart`
 
 [Configuring documentation for Phusion Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_configuring_phusion_passenger)
 
