@@ -84,6 +84,4 @@ Replace all with [this](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-
 
 **Remember to** `sudo service nginx restart`
 
-[Configuring documentation for Phusion Passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_configuring_phusion_passenger)
-
-[Configuring documentation for Nginx](http://wiki.nginx.org/Configuration)
+Configuration documentation from [here](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_configuring_phusion_passenger) and [here](http://wiki.nginx.org/Configuration)
