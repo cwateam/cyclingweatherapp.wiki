@@ -10,7 +10,9 @@ Because we use Capistrano with Travis builds, we need to give Travis some privat
 
 ### Adding new private ssh key for auto deploys
 
-If you need to change deployment server you need to do this.
+[source](https://cowbell-labs.com/2014-03-06-capistrano-deploys-from-travis.html)
+
+**If you change deployment server you need to do this.**
 
 Go to your local repo root.
 
@@ -19,6 +21,8 @@ Go to your local repo root.
 Install Travis CLI tool `gem install travis`
 
 Authenticate to your account `travis login`
+
+Do next step only if you do not know encryption-password used before.
 
 Encrypt password and add it to .travis.yml file `travis encrypt DEPLOY_KEY="encryption-password" --add`
 
