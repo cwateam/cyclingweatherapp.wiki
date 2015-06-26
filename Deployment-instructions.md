@@ -1,4 +1,4 @@
-There are auto deploys from branches master, staging and development. We use [Capistrano](https://github.com/capistrano/rails/) for auto deploys.
+There are auto deploys from branches master, staging and development. We use [Capistrano](https://github.com/capistrano/capistrano) for auto deploys.
 
 When someone pushes a new commit to branch master, staging or development - [travis](https://travis-ci.org/) starts to build new version. Capistrano is set to be run ([.travis.yml](https://github.com/cwateam/cyclingweatherapp/blob/master/.travis.yml)) when Travis builds some of these branches successfully and tests passes.
 
