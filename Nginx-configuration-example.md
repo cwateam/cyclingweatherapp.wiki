@@ -78,7 +78,6 @@ http {
     server {
         listen       80;
         server_name  cwa_production;
-        rails_env production;
         root /home/deployer/apps/cwa/current/public;
 
         passenger_enabled on;
@@ -88,7 +87,6 @@ http {
     server {
         listen       81;
         server_name  cwa_staging;
-        rails_env development;
         root /home/deployer/apps/cwa_sta/current/public;
 
         passenger_enabled on;
