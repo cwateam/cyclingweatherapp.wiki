@@ -100,13 +100,15 @@ Add all lines listed in that file to opened .bashrc
 ### Node.js and Bower
 ```shell
 # Download Node.Js package
-wget https://nodejs.org/dist/v0.12.5/node-v0.12.5-linux-x86.tar.gz
+`wget https://nodejs.org/dist/v0.12.5/node-v0.12.5-linux-x86.tar.gz`
 
 #Extract files
-tar -xzv node-v0.12.5-linux-x86.tar.gz
+`tar -xzvf node-v0.12.5-linux-x86.tar.gz`
+
+`cd node-v0.12.5-linux-x86`
 
 # In your extracted node-vX.YY.ZZ directory  
-./configure  
+./configure
 # The following will take some time
 make  
 sudo make install  
