@@ -15,4 +15,4 @@ layer2.color_drops.create value:30, color:"204,0,102"
  
 Values should be given from smallest value to the biggest. The code uses RGBA colors but the alpha value is given elsewhere in the code thus the color should be given to database in RGB form with three numbers. For example color red would be "255,0,0”. The number of colordropps on a layer is arbitrary. The colors for the values between the given values are created automatically. 
 
-Actually used layers are currently hard-coded in the code. To use a new layer in the application changes are needed at least in gdal_job.rb and mapLegend.js.erb to make the layer_name or layer_id in database queries correspond the desired layer.
+Actually used layers are currently hard-coded in the code. To use a new layer in the application changes are needed at least in gdal_job.rb and mapLegend.js.erb to make the layer_name or layer_id in database queries to correspond the desired layer.
