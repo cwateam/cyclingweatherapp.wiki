@@ -85,3 +85,14 @@ Replace all with [this](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-
 **Remember to** `sudo service nginx restart`
 
 Configuration documentation from [here](https://www.phusionpassenger.com/documentation/Users%20guide%20Nginx.html#_configuring_phusion_passenger) and [here](http://wiki.nginx.org/Configuration)
+
+### Add env variables for application
+`nano /home/deployer/.bashrc`
+
+Go to your google drive and open directory cwa secrets.
+
+Open directory environment variables.
+
+Open file Environment variable lines to be added to .bashrc
+
+Add all lines listed in that file to opened .bashrc
