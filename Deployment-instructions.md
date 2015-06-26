@@ -14,6 +14,8 @@ Because we use Capistrano with Travis builds, we need to give Travis some privat
 
 **If you change deployment server you need to do this.**
 
+**If you have public key from ssh key pair in use, just put that key in new server.**
+
 Go to your local repo root.
 
 `cd cwa`
