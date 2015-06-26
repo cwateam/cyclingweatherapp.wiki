@@ -1,0 +1,2 @@
+[Adding new layers](https://github.com/cwateam/cyclingweatherapp/wiki/Adding-new-layers-to-visualize-data)  
+[How data is gathered from Thingsee device](https://github.com/cwateam/cyclingweatherapp/wiki/How-the-application-receives-data-from-Thinsee-device)
