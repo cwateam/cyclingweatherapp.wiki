@@ -103,7 +103,7 @@ Add all lines listed in that file to opened .bashrc
 wget https://nodejs.org/dist/v0.12.5/node-v0.12.5-linux-x86.tar.gz
 
 #Extract files
-tar -xzv v0.12.5-linux-x86.tar.gz
+tar -xzv node-v0.12.5-linux-x86.tar.gz
 
 # In your extracted node-vX.YY.ZZ directory  
 ./configure  
