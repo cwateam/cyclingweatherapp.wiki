@@ -1,0 +1,11 @@
+Currently the software gathers data from Thingsee One device by using uses Thingsee cloud at http://dashboard.thingsee.com. The device sends data to the cloud and Cyclingweatherapp receives it from the cloud using REST. This is likely not a good solution for a bigger scale, however it was used here because the current beta version of the Thingsee One device was not able to send data directly. The logic that application uses to gather and display data from Thingsee device is explained here in broad terms to make it easier to understand the inner logic of the application.
+
+The Thingsee device is easiest to configure by using the tools provided by  http://dashboard.thingsee.com. File named profile.jsn is created and loaded to the device. Profile.jsn includes the instructions for the device about what kind of information it should gather and send forward. Currently the Cyclingweatherapp requires that a Thingsee device is configured so that it sends the location as latitude and longitude on the same event with the other sensor data such as temperature.
+
+Cyclingweatherapp uses ThingseeCloudJob.rb to gather data from the thingsee cloud.  ThingseeCloudJob.rb calls task ThingseeCloudDatum to do the actual work of receiving data using REST.  ThingseeCloudDatum receives a new token for the cloud by sending the user name and password of the user account to which the Thingsee device is registered. Then, using  the token and the device id, the most recent sensor event that the cloud has received from the device is requested with a REST query. User name, password and device id are defined in the application.yml file. Then datatransformer class  ThingseeCloudTemperatureDataTransformer is used to make data consistent with data gathered from other sources. ThingseeCloudJob.rb then stores the data to database on Firebase. ThingseeCloudJob.rb is run every 5 minutes, which is defined in the schedule.rb. 
+
+Currently only one Thingsee device is used to gather data. To receive data from multiple devices some changes to the code are needed. 
+
+Similar approach is used to receive and store data from FMI. FMI requires an apikey that should be in the application.yml file.
+
+The application can be easily configured to receive data from other sources. New data sources that send data in different form require a new datatranformer class.
