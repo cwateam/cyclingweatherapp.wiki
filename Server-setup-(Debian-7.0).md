@@ -99,7 +99,13 @@ Add all lines listed in that file to opened .bashrc
 
 ### Node.js and Bower
 Fetch the install package from the [Node.js website](https://nodejs.org/). Extract it, navigate to the extracted directory in a terminal and run the following (tested with node-v0.12.5):
-```shell  
+```shell
+# Download Node.Js package
+wget https://nodejs.org/dist/v0.12.5/node-v0.12.5-linux-x86.tar.gz
+
+#Extract files
+tar xzv your-node-package.tar.gz
+
 # In your extracted node-vX.YY.ZZ directory  
 ./configure  
 # The following will take some time
