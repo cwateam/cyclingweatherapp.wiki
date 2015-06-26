@@ -1,10 +1,6 @@
 Welcome to the cyclingweatherapp wiki!
 
-[Development environment](https://github.com/cwateam/cyclingweatherapp/wiki/Development-environment)
-
-[Server setup (Debian 7.0)](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup-(Debian-7.0))
-
-[Deployment instructions](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-instructions)
-
-[Development workflow](https://github.com/cwateam/cyclingweatherapp/wiki/Development-workflow)
-
+[Server setup](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup)  
+[Development environment and deploying](https://github.com/cwateam/cyclingweatherapp/wiki/Development-environment-and-deploying)  
+[Database and object diagrams](https://github.com/cwateam/cyclingweatherapp/wiki/Database-and-object-diagrams)  
+[Issues and other information](https://github.com/cwateam/cyclingweatherapp/wiki/Issues-and-other-information)
