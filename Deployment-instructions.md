@@ -12,7 +12,7 @@ Because we use Capistrano with Travis builds, we need to give Travis some privat
 
 [source](https://cowbell-labs.com/2014-03-06-capistrano-deploys-from-travis.html)
 
-**If you change deployment server you need to do this.**
+**If you change deployment server and you don't know public key from ssh key pair in use you need to do this.**
 
 **If you have public key from ssh key pair in use, just put that key in a new server.**
 
