@@ -19,9 +19,9 @@ The following instructions have been tested on a fresh Ubuntu 14.04 installation
 Run the following in a terminal (requires root privileges).  
 ```shell  
 # Install some prerequisites  
-sudo apt-get install g++ npm git libffi-dev zlib1g-dev openssl libssl-dev  
+sudo apt-get install g++ npm git libffi-dev zlib1g-dev openssl libssl-dev libsqlite3-dev  
 # Not all of the following may be strictly necessary, so you may attempt installation without these, and install them in case of failure  
-sudo apt-get install autoconf bison libyaml-dev libreadline6-dev libncurses5-dev libgdbm3 libgdbm-dev  
+# autoconf bison libyaml-dev libreadline6-dev libncurses5-dev libgdbm3 libgdbm-dev  
 ```
 
 ### Node.js and Bower
@@ -30,12 +30,12 @@ Fetch the install package from the [Node.js website](https://nodejs.org/). Extra
 ```shell  
 # In your extracted node-vX.YY.ZZ directory  
 ./configure  
-# The following will take some time
+# Note: the following will take some time
 make  
 sudo make install  
-# To check installation succeeded
+# Check installation succeeded
 node --version
-# Install bower
+# Install bower (this will also take some time)
 sudo npm install -g bower  
 ```
 
@@ -66,3 +66,7 @@ rbenv rehash
 gem install rails  
 rbenv rehash  
 ```
+
+## Project directory setup
+Clone the project repository, navigate to the cwa directory and run ```bundle install```. Then run the required migrations with ```rake db:migrate RAILS_ENV=development```. If you wish to user the provided Thingsee device profile, you may seed your database with ```rake db:seed```.  
+In order to set up your own server, you will need an ```application.yml``` file in the config directory, containing the necessary environment variables; see the file ```config/application.example.yml``` for a template.  
