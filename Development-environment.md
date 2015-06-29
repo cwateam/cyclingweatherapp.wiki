@@ -1,5 +1,3 @@
-# Development environment
-
 The backend of the project is made with Ruby on Rails, with AngularJS in the front. In addition, you will need git for revision control.  
 
 Required technologies therefore include  
