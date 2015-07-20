@@ -22,7 +22,7 @@ sudo apt-get install g++ npm git libffi-dev zlib1g-dev openssl libssl-dev libsql
 
 ### Node.js and Bower
 These should be installed first as some of the gems in the project rely on these.  
-Fetch the install package from the [Node.js website](https://nodejs.org/). Extract it, navigate to the extracted directory in a terminal and run the following (tested with node-v0.12.5):
+Fetch the source code package from the [Node.js website](https://nodejs.org/). Extract it, navigate to the extracted directory in a terminal and run the following (tested with node-v0.12.5):
 ```shell  
 # In your extracted node-vX.YY.ZZ directory  
 ./configure  
