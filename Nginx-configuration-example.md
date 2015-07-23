@@ -96,7 +96,7 @@ http {
     server {
         listen       82;
         server_name  cwa_development;
-        rails_env development;
+        passenger_app_env development;
         root /home/deployer/apps/cwa_dev/current/public;
 
         passenger_enabled on;
