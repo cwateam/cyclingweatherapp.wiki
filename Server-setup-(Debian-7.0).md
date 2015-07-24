@@ -26,7 +26,7 @@ Then run `\curl -L https://get.rvm.io | bash -s stable --rails` again.
 
 Will take awhile..
 
-Make our environment aware of the new RVM installation `source ~/.rvm/scripts/rvm`
+Make your environment aware of the new RVM installation `source ~/.rvm/scripts/rvm`
 
 ### Install Passenger and Nginx
 
