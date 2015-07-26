@@ -6,7 +6,7 @@ Add user deployer `adduser deployer`
 
 Add deployer to sudoers group `adduser deployer sudo`
 
-### Add swap if needed
+### Add swap or physical main memory if needed
 
 Some server software installation steps needs at least 1 GB main memory.
 
