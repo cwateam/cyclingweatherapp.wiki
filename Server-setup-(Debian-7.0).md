@@ -6,6 +6,20 @@ Add user deployer `adduser deployer`
 
 Add deployer to sudoers group `adduser deployer sudo`
 
+### Add swap if needed
+
+Some server software installation steps needs at least 1 GB main memory.
+
+Running application needs at least 4 GB main memory.
+
+Check total main memory avail `free` (as root)
+
+If total is under 4 GB please add some swap or physical main memory.
+
+#### Adding swap
+
+UNDER CONSTRUCTION
+
 ### Install RVM, Ruby and Rails (single-user install for deployer)
 
 [source](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-on-an-debian-7-0-wheezy-vps-using-rvm)
