@@ -8,9 +8,9 @@ Add deployer to sudoers group `adduser deployer sudo`
 
 ### Add swap or physical main memory if needed
 
-Some server software installation steps needs at least 1 GB main memory.
+**Some server software installation steps needs at least 1 GB main memory.**
 
-Running application needs at least 4 GB main memory.
+**Running application needs at least 4 GB main memory.**
 
 Check total main memory avail `free` (as root)
 
@@ -18,7 +18,21 @@ If total is under 4 GB please add some swap or physical main memory.
 
 #### Adding swap
 
-UNDER CONSTRUCTION
+[source](http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/)
+
+Login as root.
+
+Create storage file (1024 * 512MB = 524288 block size) `dd if=/dev/zero of=/swapfile1 bs=1024 count=524288`
+
+Secure swap file `chown root:root /swapfile1` and `chmod 0600 /swapfile1`
+
+Set up a Linux swap area `mkswap /swapfile1`
+
+Enable the swap file `swapon /swapfile1`
+
+Update /etc/fstab file to activate /swapfile1 after Linux system reboot by adding `/swapfile1 none swap sw 0 0` to /etc/fstab file
+
+Verify with `free`-command
 
 ### Install RVM, Ruby and Rails (single-user install for deployer)
 
