@@ -22,7 +22,7 @@ If total is under 4 GB please add some swap or physical main memory.
 
 Login as root.
 
-Create storage file (1024 * 512MB = 524288 block size) `dd if=/dev/zero of=/swapfile1 bs=1024 count=524288`
+Create storage file (1024 * 3584MB = 3670016 block size) `dd if=/dev/zero of=/swapfile1 bs=1024 count=3670016`
 
 Secure swap file `chown root:root /swapfile1` and `chmod 0600 /swapfile1`
 
