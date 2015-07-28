@@ -1,2 +1,0 @@
-[Server setup (Debian 7.0)](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup-(Debian-7.0))  
-[Nginx configuration example](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)
