@@ -1,6 +1,17 @@
 Welcome to the cyclingweatherapp wiki!
 
-[Server setup](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup)  
-[Development environment and deploying](https://github.com/cwateam/cyclingweatherapp/wiki/Development-environment-and-deploying)  
-[Database and object diagrams](https://github.com/cwateam/cyclingweatherapp/wiki/Database-and-object-diagrams)  
-[Issues and other information](https://github.com/cwateam/cyclingweatherapp/wiki/Issues-and-other-information)
+1. **Server setup**  
+  1.1 [Server setup (Debian 7.0)](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup-(Debian-7.0))  
+  1.2 [Nginx configuration example](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)  
+2. **Development environment and deploying**  
+  2.1 [Deployment diagram](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-diagram)  
+  2.2 [Development environment](https://github.com/cwateam/cyclingweatherapp/wiki/Development-environment)  
+  2.3 [Development workflow](https://github.com/cwateam/cyclingweatherapp/wiki/Development-workflow)  
+  2.4 [Environment variables](https://github.com/cwateam/cyclingweatherapp/wiki/Environment-variables)  
+3. **[Deployment instructions](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-instructions)**  
+4. **Database and object diagrams**  
+  4.1 [Object diagram](https://github.com/cwateam/cyclingweatherapp/wiki/Object-diagram)  
+  4.2 [Database schema](https://github.com/cwateam/cyclingweatherapp/wiki/Database-schema)  
+5. **Issues and other information**  
+  5.1 [Adding new layers](https://github.com/cwateam/cyclingweatherapp/wiki/Adding-new-layers-to-visualize-data)  
+  5.2 [How data is gathered from Thingsee device](https://github.com/cwateam/cyclingweatherapp/wiki/How-the-application-receives-data-from-Thinsee-device)
