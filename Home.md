@@ -9,9 +9,10 @@ Welcome to the cyclingweatherapp wiki!
   2.3 [Development workflow](https://github.com/cwateam/cyclingweatherapp/wiki/Development-workflow)  
   2.4 [Environment variables](https://github.com/cwateam/cyclingweatherapp/wiki/Environment-variables)  
 3. **[Deployment instructions](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-instructions)**  
-4. **Database and object diagrams**  
+4. **Technical documentation**  
   4.1 [Object diagram](https://github.com/cwateam/cyclingweatherapp/wiki/Object-diagram)  
   4.2 [Database schema](https://github.com/cwateam/cyclingweatherapp/wiki/Database-schema)  
+  4.3 [Datatransformer API (back end)](https://github.com/cwateam/cyclingweatherapp/wiki/Datatransformer-API-(back-end))  
 5. **Issues and other information**  
   5.1 [Adding new layers](https://github.com/cwateam/cyclingweatherapp/wiki/Adding-new-layers-to-visualize-data)  
   5.2 [How data is gathered from Thingsee device](https://github.com/cwateam/cyclingweatherapp/wiki/How-the-application-receives-data-from-Thinsee-device)
