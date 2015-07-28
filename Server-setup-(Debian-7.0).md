@@ -142,3 +142,5 @@ Add line `AllowAgentForwarding yes` to /etc/ssh/sshd_config. Good location would
 Add a public key from travis deployment ssh key pair to `home/deployer/.ssh/authorized_keys`.
 
 The public key could be obtained from `config/deploy_id_rsa_enc_travis` with command `openssl aes-256-cbc -k "encryption-password" -in config/deploy_id_rsa_enc_travis -d -a -out config/deploy_id_rsa`. Take a look: [Deployment instructions: Adding new private ssh key for auto deploys](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-instructions#adding-new-private-ssh-key-for-auto-deploys)
+
+It's very important to use **strong** pass to encrypt private ssh-key!
