@@ -2,7 +2,7 @@
 
 [dotenv](https://github.com/bkeepers/dotenv) is used for handling and serving env variables. In brief dotenv translates lines from .env-file to ENV:s.
 
-Environment variables are stored in files `.env` and `config/.env_enc_travis`. dotenv reads former and latter contains env:s in encoded form to be passed to Travis and deployment server. There's no need to configure env:s in Travis or deployment server separately. Just make sure that `config/.env_enc_travis` contains latest version of env:s used in the project.
+Environment variables are stored in files `.env` and `config/.env_enc_travis`. dotenv reads former and latter contains env:s in encoded form to be passed to [Travis](https://travis-ci.org/) and deployment server. There's no need to configure env:s in Travis or deployment server separately. Just make sure that `config/.env_enc_travis` contains latest version of env:s used in the project.
 
 ###How to get env:s in development environment###
 
