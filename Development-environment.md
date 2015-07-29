@@ -67,6 +67,6 @@ rbenv rehash
 Clone the project repository, navigate to the cwa directory and run ```bundle install```. Then run the required migrations with ```rake db:migrate RAILS_ENV=development```. If you wish to user the provided Thingsee device profile, you may seed your database with ```rake db:seed```.  
 Finally, install the required Bower dependencies with ```rake bower:install```.  
 
-You may try out the app by running ```rails s``` in the terminal and navigating to ```localhost:3000``` in your browser.  
+Get environment variables: [Environment variables: How to get envs in development environment](https://github.com/cwateam/cyclingweatherapp/wiki/Environment-variables#how-to-get-envs-in-development-environment)
 
-In order to set up your own server, you will need an ```application.yml``` file in the config directory, containing the necessary environment variables; see the file ```config/application.example.yml``` for a template.  
+You may try out the app by running ```rails s``` in the terminal and navigating to ```localhost:3000``` in your browser.  
