@@ -10,6 +10,8 @@ Environment variables are stored in files `.env` and `config/.env_enc_travis`. d
 
 Use command `openssl aes-256-cbc -k "encryption-password" -in config/.env_enc_travis -d -a -out .env` or get .env from google drives folder cwa secrets.
 
+.evn should be placed in apps root (there's Gemfile in that folder fe).
+
 ###How to update env:s###
 
 When latest version is in `.env`-file in projects root please use command `openssl aes-256-cbc -k "encryption-password" -in .env -out config/.env_enc_travis -a`, commit and push and that's it. Remember to update .env in google drive folder cwa secrets also. Please notice that the same encryption-password is used for deployment ssh-key encryption ([Deployment instructions: adding new private ssh key for auto deploys](https://github.com/cwateam/cyclingweatherapp/wiki/Deployment-instructions#adding-new-private-ssh-key-for-auto-deploys)). Also it would be good to hint other developers about changed env:s..
