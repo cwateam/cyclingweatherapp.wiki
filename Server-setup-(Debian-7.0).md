@@ -100,6 +100,14 @@ Now you can start and stop redis with commands `sudo service redis_6379 start` a
 
 To set Redis to automatically start at boot, run `sudo update-rc.d redis_6379 defaults`
 
+### Secure Redis
+
+Check firewall settings for Redis security. Application uses Redis only for scheduling jobs, but anyway it could be good idea to block incoming tcp-connections to port 6379 somehow.
+
+If iptables default policy is allow then command (as sudo or root) `iptables -A INPUT -p tcp --dport 6379 -j DROP` could be vital.
+
+Read [https://redisscan.shadowserver.org/](https://redisscan.shadowserver.org/) for more info about how important it is to block tcp/6379 (or some other port for Redis).
+
 ### Install Gdal
 
 `sudo apt-get install gdal-bin`
