@@ -6,6 +6,8 @@ Capistrano deploys master branch to production, staging to staging and developme
 
 **There are two places where to configure deployments:** [/cwa/config/deploy.rb](https://github.com/cwateam/cyclingweatherapp/blob/master/cwa/config/deploy.rb) and [/cwa/config/deploy/](https://github.com/cwateam/cyclingweatherapp/tree/master/cwa/config/deploy). These four .rb files are commented so that configuring should be possible. Capistranos [configuration documentation](http://capistranorb.com/documentation/getting-started/configuration/) could be also helpful.
 
+**Deployment server ip - and user configurations are set via [env:s](https://github.com/cwateam/cyclingweatherapp/wiki/Environment-variables).** 
+
 Documentation regarding Capistranos role -and server based syntax: [http://capistranorb.com/documentation/getting-started/preparing-your-application/](http://capistranorb.com/documentation/getting-started/preparing-your-application/)
 
 Because we use Capistrano with Travis builds, we need to give Travis some private ssh key so that Capistrano is able to run commands in deployment server via ssh. That private encoded (aes 256 cbc) ssh key should be in file [/cwa/config/deploy_id_rsa_enc_travis](https://github.com/cwateam/cyclingweatherapp/blob/master/cwa/config/deploy_id_rsa_enc_travis)
