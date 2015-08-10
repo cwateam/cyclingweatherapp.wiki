@@ -1,5 +1,7 @@
-Welcome to the cyclingweatherapp wiki!
+### State of the development
+In development and staging branches [asset pipeline](http://guides.rubyonrails.org/asset_pipeline.html) seems to work now. Next step could be to solve problems which are visible when went to [http://46.101.173.124:81/](http://46.101.173.124:81/) with Chrome and looked contents of JavaScript-console. StackOverflow - post maybe regarding this issue: [http://stackoverflow.com/questions/27343739/what-does-error-injectorunpr-unknown-provider-tprovider-t-myactiveli](http://stackoverflow.com/questions/27343739/what-does-error-injectorunpr-unknown-provider-tprovider-t-myactiveli)
 
+### Contents
 1. **Server setup**  
   1.1 [Server setup (Debian 7.0)](https://github.com/cwateam/cyclingweatherapp/wiki/Server-setup-(Debian-7.0))  
   1.2 [Nginx configuration example](https://github.com/cwateam/cyclingweatherapp/wiki/Nginx-configuration-example)  
